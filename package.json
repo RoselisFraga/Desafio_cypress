@@ -1,15 +1,22 @@
+ 
 {
   "name": "desafio_cypress",
   "version": "1.0.0",
   "description": "",
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": false,
+    "stepDefinitions": "cypress/support/step-definitions/"
+  },
   "devDependencies": {
+    "cypress": "^15.14.2",
     "cypress-cucumber-preprocessor": "^4.3.1"
   }
 }
+ 
